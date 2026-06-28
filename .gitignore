@@ -1,0 +1,5 @@
+.venv
+pali_stats.egg-info/
+*.log
+__pycache__/
+data/*.txt
